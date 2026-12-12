@@ -1,0 +1,13 @@
+{
+    "board_id": 903,
+    "magic": "PX4FWv1",
+    "description": "Firmware for the FNMI H753-MRC v1.0 board",
+    "image": "",
+    "build_time": 0,
+    "summary": "FNMI-H753-MRC-V1",
+    "version": "0.1",
+    "image_size": 0,
+    "image_maxsize": 1835008,
+    "git_identity": "",
+    "board_revision": 0
+}

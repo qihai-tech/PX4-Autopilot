@@ -1,0 +1,17 @@
+#!/bin/sh
+#
+# FNMI H753-MRC v1 specific board sensors init
+#------------------------------------------------------------------------------
+
+board_adc start
+
+# IMU1 on SPI1
+icm42688p -s -b 1 start
+
+# IMU2 on SPI4 (second device)
+bmi088 -A -s -b 4 start
+bmi088 -G -s -b 4 start
+
+# Magnetometer on I2C1 (internal)
+# ist8310 -I -b 1 start
+ist8310 -I -b 1 -R 4 start

@@ -1,0 +1,12 @@
+#!/bin/sh
+#
+# FNMI H753-MRC v1 specific board defaults
+#------------------------------------------------------------------------------
+
+# Disable battery 1 monitoring.
+param set-default BAT1_SOURCE -1
+
+# Bypass Commander's power supply and battery health checks.
+param set-default CBRK_SUPPLY_CHK 894281
+
+rgbled_pwm start
